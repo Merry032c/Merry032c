@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Muhammad%20Umair&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20iOS%20%26%20Android&descAlignY=58&descSize=20" width="100%" alt="Muhammad Umair — Flutter Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Muhammad%20Umair&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20iOS%20%26amp;%20Android&descAlignY=58&descSize=20" width="100%" alt="Muhammad Umair — Flutter Developer"/>
 
 <a href="https://github.com/Merry032c"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=Flutter+App+Developer+%E2%80%94+iOS+%26+Android;Subscriptions+%2B+Paywalls+%2B+In-App+Purchases;10%2B+Apps+Shipped+to+the+Stores;Firebase+%7C+REST+APIs+%7C+Stripe+%7C+On-Device+AI" alt="Typing intro"/></a>
 
